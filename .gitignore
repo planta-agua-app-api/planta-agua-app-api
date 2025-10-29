@@ -1,0 +1,13 @@
+# Directorios de dependencias
+node_modules/
+
+# Archivos de entorno y credenciales (¡SEGURIDAD!)
+.env
+
+# Logs y resultados de pruebas
+*.log
+npm-debug.log*
+
+# Archivos de compilación de Node (si existieran)
+dist/
+build/
